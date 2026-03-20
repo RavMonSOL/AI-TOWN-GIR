@@ -26,7 +26,7 @@ export default PixiComponent('Viewport', {
       events: app.renderer.events,
       passiveWheel: false,
       ...viewportProps,
-    });
+    } as any);
     if (viewportRef) {
       viewportRef.current = viewport;
     }
